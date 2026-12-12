@@ -1,0 +1,13 @@
+command for ADAS Main project
+
+NEXT ==> cd ..
+
+NEXT ==> cd ..
+
+NEXT ==> cd /d "E:\Disk - D\Local Disk - D (OLD)\ES course\ES@37\ADAS\LEARNING_DOCUMENTS\DAY_11"
+
+NEXT ==> dir
+
+NEXT ==> python python_code.py --port COM1
+
+NEXT ==>

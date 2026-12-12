@@ -1,0 +1,12 @@
+../Core/Src/main.c:55:6:HAL_TIM_PeriodElapsedCallback	3
+../Core/Src/main.c:92:5:main	4
+../Core/Src/main.c:226:6:HAl_UART_RxCpltCallback	2
+../Core/Src/main.c:237:13:Print_Status	1
+../Core/Src/main.c:287:6:SystemClock_Config	4
+../Core/Src/main.c:334:13:MX_ADC1_Init	3
+../Core/Src/main.c:381:13:MX_TIM1_Init	7
+../Core/Src/main.c:456:13:MX_TIM2_Init	4
+../Core/Src/main.c:501:13:MX_TIM3_Init	4
+../Core/Src/main.c:558:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:591:13:MX_GPIO_Init	1
+../Core/Src/main.c:646:6:Error_Handler	1
